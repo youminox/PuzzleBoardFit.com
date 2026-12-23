@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const core: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, lastModified: now, priority: 1.0 },
     { url: `${SITE_URL}/guides/`, lastModified: now, priority: 0.9 },
+    { url: `${SITE_URL}/carlos-eden-lingan-borja/`, lastModified: now, priority: 0.7 },
     { url: `${SITE_URL}/about/`, lastModified: now, priority: 0.7 },
     { url: `${SITE_URL}/affiliate-disclosure/`, lastModified: now, priority: 0.5 },
     { url: `${SITE_URL}/privacy-policy/`, lastModified: now, priority: 0.4 },

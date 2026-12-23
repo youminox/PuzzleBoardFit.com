@@ -80,8 +80,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col justify-between gap-2 border-t border-white/10 pt-6 text-[11px] text-slate-400 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Owned and operated by {LEGAL_OWNER} (
-            {LEGAL_LOCATION})
+            © {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#fbbf24]/70 underline-offset-4 hover:text-[#fbbf24]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             Contact:{" "}

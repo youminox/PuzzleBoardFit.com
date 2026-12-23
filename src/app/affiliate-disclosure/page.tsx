@@ -27,8 +27,7 @@ export default function AffiliateDisclosurePage() {
           Commission (FTC) Endorsement Guides and the Amazon Associates Operating Agreement, we
           disclose that outbound links to <strong>Amazon.com</strong> (tracking ID{" "}
           <code>charlielingan-20</code>) and <strong>Amazon.es</strong> (tracking ID{" "}
-          <code>charlielingan-21</code>) are affiliate links marked with{" "}
-          <code>rel=&quot;nofollow sponsored&quot;</code>.
+          <code>charlielingan-21</code>) are clearly disclosed affiliate links.
         </p>
         <h2>How Affiliate Commissions Affect Our Reviews</h2>
         <p>
